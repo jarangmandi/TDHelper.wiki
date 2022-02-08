@@ -1,3 +1,50 @@
+v3.1.0.0
+--------
+* First version released by Cmdr JarangMandi
+
+**Enhancements**
+* Issue-#3  - The Fleet Carrier option is not supported
+* Issue-#11 - Management of "age" less than 1.0 days
+* Issue-#12 - Addition of filter for Odyssey stations
+* Issue-#14 - Switch to "Output" window on "Start"
+* Issue-#15 - Add "Last Output" tab to bottom window
+* Issue-#19 - Change "ownership" of TDHelper to Jarangmandi
+
+**Bug Fixes**
+* Issue-#1  - Mini-mode button enabled after full network log refresh
+* Issue-#2  - Run command Destination not cleared
+* Issue-#4  - Exception thrown when updating commander profile
+* Issue-#5  - Destination list after full refresh from netlogs
+* Issue-#7  - Fails to correctly detect when a new version of TD is available
+* Issue-#9  - DB Maintenance - Analyze and Vacuum transposed
+* Issue-#10 - Import command run after Analyze
+* Issue-#16 - "Shorten" included when checked, but no Destination station provided
+* Issue-#17 - The tooltip for the "Stock" box is incorrect
+
+v3.0.0.2
+--------
+* Attempt to reduce the long delay issue when selecting a source for the first time.
+* Added indexing commands to try and improved database access speed.
+* Added a dummy call to the station data for Shinrarta Dezhra/Jameson Memorial during startup to get over the first access problem.
+* Changed the manifest location folder to TDHelper3 for this version.
+
+v3.0.0.1
+--------
+* Fix bug that overflowed the int limits when checking ther version number for TDH3
+
+v3.0.0.0
+--------
+* Updated TDH to use "pip" commands to install and upgrade tradedangerous.
+* Used the official AppConfig.xml locations to try and locate the file automatically using the manual method as a fallback.
+* Examined the PATH environment variable to locate the python pathg using the manual method as a fallback.
+
+v2.1.0.5
+--------
+* Removed the "progbar" option on the TD comand line as this no longer does anything and the progress bar is the default.
+* Fixed issue with availableShips being null.
+* Fixed issue with old data command. the command "trade.py olddata" is valid.
+* Removed old data route limit and added warning to tooltip instead.
+
 v2.1.0.4
 --------
 * Added support for "--ls-max" and "--planetary" to the OldData command.
