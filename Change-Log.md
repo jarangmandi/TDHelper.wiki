@@ -1,3 +1,15 @@
+v3.1.1.0
+--------
+
+Minor update to bring "Buy" functionality in line with the underlying trade-dangerous, and to (hopefully, this time) correctly detect when a new version of trade-dangerous has been released.
+
+**Enhancements**
+* Issue-#20  - Add --max-ls parameter to "Buy" command
+
+**Bug Fixes**
+* Issue-#21  - Still doesn't detect when a new version of TD is available 
+
+
 v3.1.0.0
 --------
 * First version released by Cmdr JarangMandi
